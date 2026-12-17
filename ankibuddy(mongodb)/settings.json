@@ -1,6 +1,6 @@
 {
     "user_settings": {
-        "username": "baker",
+        "username": "YOUR_MONGODB_USERNAME",
         "password": "YOUR_MONGODB_PASSWORD",
         "deckName": "SentenceMining::Vocabulary",
         "modelName": "Japanese Audio Vocabulary"

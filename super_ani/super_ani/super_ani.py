@@ -104,7 +104,7 @@ def display_and_select_torrents(torrents):
     return selected_torrents
 
 def download_torrent(magnet_link, anime_name_native, save_path):
-    qbt_client = qbittorrentapi.Client(host='localhost', port=8080, username='admin', password='adminadmin')
+    qbt_client = qbittorrentapi.Client(host='localhost', port=8080, username=os.environ.get('QBT_USER', 'admin'), password=os.environ.get('QBT_PASSWORD', ''))
 
     try:
         qbt_client.auth_log_in()

@@ -1,8 +1,9 @@
+import os
 import qbittorrentapi as qb
 import requests
 import json
 
-qbt_client = qb.Client(host='localhost', port='8080', username='admin', password='password')
+qbt_client = qb.Client(host='localhost', port='8080', username=os.environ.get('QBT_USER', 'admin'), password=os.environ.get('QBT_PASSWORD', ''))
 
 try:
     qbt_client.auth_log_in()

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+*.pickle
+client_secret*.json
+token_*.pickle
+*.mp3
+.env
