@@ -1,0 +1,5 @@
+requests
+Pillow
+tqdm
+fuzzywuzzy[speedup]
+pywin32; sys_platform == "win32"
